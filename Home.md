@@ -12,5 +12,11 @@ Below is a list of all Arc documentation.
   - [Global Required Parameters](https://github.com/shayanderson/arc/wiki/2.-Cores#global-required-parameters)
   - [Log Handler](https://github.com/shayanderson/arc/wiki/2.-Cores#log-handler)
   - [Templates](https://github.com/shayanderson/arc/wiki/2.-Cores#templates)
-3. [Response](#)
-	[...]
+3. [Response](https://github.com/shayanderson/arc/wiki/3.-Response)
+  - [Response Types](https://github.com/shayanderson/arc/wiki/3.-Response#response-types)
+  - [Create a Response](https://github.com/shayanderson/arc/wiki/3.-Response#create-a-response)
+  - [Initialize Method](https://github.com/shayanderson/arc/wiki/3.-Response#initialize-method)
+  - [Data Method](https://github.com/shayanderson/arc/wiki/3.-Response#data-method)
+  - [Database Method](https://github.com/shayanderson/arc/wiki/3.-Response#database-method)
+  - [Log Method](https://github.com/shayanderson/arc/wiki/3.-Response#log-method)
+  - [Template Method](https://github.com/shayanderson/arc/wiki/3.-Response#log-method)
