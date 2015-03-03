@@ -2,9 +2,8 @@
 ### Response Types
 Creating a response class and action is simple. There are two types of request/response structures, one is `/core/class/action` and the other is `/core/group/class/action`.
 
-The **first request type** `/core/class/action` will require the response class file `_app/lib/Core/Class.php` and class `\Core\Class`.
-
-The **second request type** `/core/group/class/action` will require the response class file `_app/lib/Core/Group/Class.php` and class `\Core\Group\Class`.
+- The **first request type** `/core/class/action` will require the response class file `_app/lib/Core/Class.php` and class `\Core\Class`.
+- The **second request type** `/core/group/class/action` will require the response class file `_app/lib/Core/Group/Class.php` and class `\Core\Group\Class`.
 
 Use whatever request/response structure is best for your API server and system architecture.
 
