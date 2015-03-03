@@ -1,4 +1,3 @@
-# Arc / Getting Started
 ### System Requirements
 Arc requires a server running PHP 5.5.0 or higher.
 
