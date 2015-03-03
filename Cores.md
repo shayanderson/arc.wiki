@@ -103,7 +103,8 @@ Core templates can be used as canned responses, here is an example
 	// set a core template (for a failed request)
 	$core->setTemplate('fail', ['fail' => 1]);
 	// set a core callable template (for a update x records)
-	$core->setTemplate('affected', function($affected) { return ['updated' => (int)$affected]; });
+	$core->setTemplate('affected', function($affected) { 
+		return ['updated' => (int)$affected]; });
 	// register core
 	\Arc\Server::registerCore($core);
 ```
