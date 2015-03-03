@@ -1,4 +1,3 @@
-# Arc / Response
 ### Response Types
 Creating a response class and action is simple. There are two types of request/response structures, one is `/core/class/action` and the other is `/core/group/class/action`.
 
