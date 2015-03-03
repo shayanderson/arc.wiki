@@ -1,4 +1,3 @@
-# Arc / Cores
 ### Create a Core
 Arc *cores* are used to group a specific set of response classes and other controls. Here is an example of how to create and register a core, this is done in the `/index.php` file in the `try/catch` statement
 ```php
