@@ -4,7 +4,7 @@ Below is a list of all Arc documentation.
 1. [Getting Started](https://github.com/shayanderson/arc/wiki/1.-Getting-Started)
   - [System Requirements](https://github.com/shayanderson/arc/wiki/1.-Getting-Started#system-requirements)
   - [Installation](https://github.com/shayanderson/arc/wiki/1.-Getting-Started#installation)
-  - [Example Response Class](https://github.com/shayanderson/arc/wiki/1.-Getting-Started#example-response-class)
+  - [Example](https://github.com/shayanderson/arc/wiki/1.-Getting-Started#example)
 2. [Cores](https://github.com/shayanderson/arc/wiki/2.-Cores)
   - [Create a Core](https://github.com/shayanderson/arc/wiki/2.-Cores#create-a-core)
   - [Writer](https://github.com/shayanderson/arc/wiki/2.-Cores#writer)
