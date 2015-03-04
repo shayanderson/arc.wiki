@@ -7,7 +7,7 @@ Below is a list of all Arc documentation.
   - [Example](https://github.com/shayanderson/arc/wiki/1.-Getting-Started#example)
 2. [Cores](https://github.com/shayanderson/arc/wiki/2.-Cores)
   - [Create a Core](https://github.com/shayanderson/arc/wiki/2.-Cores#create-a-core)
-  - [Writer](https://github.com/shayanderson/arc/wiki/2.-Cores#writer)
+  - [Response Writer](https://github.com/shayanderson/arc/wiki/2.-Cores#response-writer)
   - [Hook File](https://github.com/shayanderson/arc/wiki/2.-Cores#hook-file)
   - [Global Required Parameters](https://github.com/shayanderson/arc/wiki/2.-Cores#global-required-parameters)
   - [Log Handler](https://github.com/shayanderson/arc/wiki/2.-Cores#log-handler)
