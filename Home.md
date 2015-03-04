@@ -23,3 +23,4 @@ Below is a list of all Arc documentation.
 4. [Request](https://github.com/shayanderson/arc/wiki/4.-Request)
   - [Create a Request](https://github.com/shayanderson/arc/wiki/4.-Request#create-a-request)
   - [Useful Properties](https://github.com/shayanderson/arc/wiki/4.-Request#useful-properties)
+  - [Manual Requests](https://github.com/shayanderson/arc/wiki/4.-Request#manual-request)
