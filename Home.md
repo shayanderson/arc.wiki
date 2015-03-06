@@ -12,6 +12,7 @@ Below is a list of all Arc documentation.
   - [Global Required Parameters](https://github.com/shayanderson/arc/wiki/2.-Cores#global-required-parameters)
   - [Log Handler](https://github.com/shayanderson/arc/wiki/2.-Cores#log-handler)
   - [Templates](https://github.com/shayanderson/arc/wiki/2.-Cores#templates)
+  - [Response Throttling](https://github.com/shayanderson/arc/wiki/2.-Cores#response-throttling)
   - [Authentication Example](https://github.com/shayanderson/arc/wiki/2.-Cores#authentication-example)
 3. [Response](https://github.com/shayanderson/arc/wiki/3.-Response)
   - [Response Types](https://github.com/shayanderson/arc/wiki/3.-Response#response-types)
